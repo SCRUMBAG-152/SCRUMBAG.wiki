@@ -394,33 +394,22 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 
 
-<a id="Languages"><h2><b><li>Languages</li></h2></b></a>
+<a id="Languages"><h2><b><li>Tools/Libraries</li></h2></b></a>
 <div>
 <ol type="1">
-<li>Vue.js</li>
+<li>React</li>
 <li>HTML 5</li>
 <li>CSS</li>
 <li>Express</li>
-<li>MongoDB</li>
+<li>Firebase</li>
+<li>NodeJS</li>
 </ol>
 <br>
 
-<ul>
-<b><li>Front-End</li></b>
-<ul>
-<li>HTML5</li>
-<li>CSS</li>
-<li>JavaScript</li>
-</ul>
-</ul>
 
-<ul>
-<b><li>Back-End</li></b>
-<ul>
-<li>MongoDB</li>
-<li>Node.Js</li>
-</ul>
-</ul>
+
+
+
 
 
 </div>
@@ -433,22 +422,28 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <h3>Milestone 1:</h3>
     <p>
       <ul>
-        <li>Wiki Page</li>
-        <li>Login/Register Page</li>
+        <li>Documentation Artifacts</li>
+        <li>Login/Register Collections</li>
+        <li>Fields for tables, task cards, projects, user profiles</li>
+        <li>Working Site</li>
+        <li>Functional Log In</li>
+        <li>Project and Board Page</li>
       </ul>
     </p>
-<h3>Milestone 2:</h3>
+<h3>Milestone 2:</h3><br>
+     <h4>TBA</h4>
    <p>
       <ul>
-        <li>Framework for all pages</li>
-        <li>Pages Linked</li>
+        <li></li>
+        <li></li>
       </ul>
     </p>
-<h3>Final Presentation:</h3>
+<h3>Final Presentation:</h3><br>
+     <h4>TBA</h4>
    <p>
       <ul>
-         <li>Ability to create projects and tasks</li>
-         <li>Drag-and-Drop functionality</li>
+         <li></li>
+         <li></li>
       </ul>
    </p>
 </div>
@@ -489,7 +484,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <br>
 </ol>
 
-<pre><b>Current State</b></pre>
+<pre><b>State at the end of FA18-150</b></pre>
 <br>
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/516797301717598208/Current_State__Website.svg">
 </p>
