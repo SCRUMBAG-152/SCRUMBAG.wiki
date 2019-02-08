@@ -9,6 +9,7 @@
 <li><a href="#Requirements">Requirements</a></li>
 <li><a href="#Overview"> Overview </a></li>
 <li><a href="#Languages"> Languages </a></li>
+<li><a href="#New">New Features</a></li>
 <li><a href="#Schedule"> Schedule </a></li>
 
 <li><a href="#Diagrams">Diagrams</a></li>
@@ -410,6 +411,21 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 
 
+
+
+</div>
+
+<br>
+<a href="#navigation">Back to Top</a>
+
+
+
+
+
+<a id="New"><h2><b><li>SP19 New Features</li></h2></b></a>
+<div>
+
+<br>
 
 
 </div>
