@@ -447,19 +447,31 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
       </ul>
     </p>
 <h3>Milestone 2:</h3><br>
-     <h4>TBA</h4>
+
    <p>
       <ul>
-        <li></li>
-        <li></li>
+        <li>Task Display Informtion</li>
+        <li>Dashboard (To-do list, Notifications)</li>
+        <li>Track: points, number of tasks, project stats</li>
+        <li>User Profiles</li>        
+        <li>Sort and Search data</li>
+        <li>Board Themes(light, dark, rainbow)</li>
+        <li>Web hosted through Netlify</li>
+        <li>Drag and Drop</li>
       </ul>
     </p>
 <h3>Final Presentation:</h3><br>
-     <h4>TBA</h4>
    <p>
       <ul>
-         <li></li>
-         <li></li>
+        <li>Admin only/user privileges</li>
+        <li>Project overview page</li>
+        <li>Burndown Chart</li>
+        <li>Dashboard display upcoming meetings</li>
+        <li>Calendar functional</li>
+        <li>Flag Tasks for assistance</li>
+        <li>Message Board/DM</li>
+        <li>Export Data</li>
+        <li>Mobile Optimized</li>
       </ul>
    </p>
 </div>
