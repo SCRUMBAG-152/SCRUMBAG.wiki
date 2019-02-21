@@ -528,55 +528,35 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
               <li>Austin</li>
            </ul>
       </ul>
+
    </p>
 </details>
 
-<p>
-    Final Presentation:
 
-   
-      <ul>
-        <li>Admin only/user privileges</li>
-           <ul>
-              <li>Austin, Tyler</li>
-           </ul>
-        <li>Project overview page</li>
-           <ul>
-              <li>Kristen</li>
-           </ul>
-        <li>Burndown Chart</li>
-           <ul>
-              <li>Tyler, Thien</li>
-           </ul>
-        <li>Dashboard display upcoming meetings</li>
-           <ul>
-              <li>Marissa, Thien</li>
-           </ul>
-        <li>Calendar functional</li>
-           <ul>
-              <li>Thien, Tyler, Austin</li>
-           </ul>
-        <li>Flag Tasks for assistance</li>
-           <ul>
-              <li>Tyler, Austin, Kristen</li>
-           </ul>
-        <li>Message Board/DM</li>
-           <ul>
-              <li>Kristen, Marissa</li>
-           </ul>
-        <li>Export Data</li>
-           <ul>
-              <li>Marissa, Tyler, Kristen</li>
-           </ul>
-        <li>Mobile Optimized</li>
-           <ul>
-              <li>Austin, Kristen, Marissa, Thien, Tyler</li>
-           </ul>
-      </ul>
+<details>
+<summary>Final Presentation:</summary>
 
-
-
-</p>
+* Admin only/user privileges
+    * Austin, Tyler
+* Project overview page
+    * Kristen
+* Burndown Chart
+    * Tyler, Thien
+* Dashboard display upcoming meetings
+    * Marissa, Thien
+* Calendar functional
+    * Thien, Tyler, Austin
+* Flag Tasks for assistance
+    * Tyler, Austin, Kristen
+* Message Board/DM
+    * Kristen, Marissa
+* Export Data
+    * Marissa, Tyler, Kristen
+* Mobile Optimized
+    * Austin, Kristen, Marissa, Thien, Tyler
+</details>
+<br>
+<br>
 
 
 |  Week          |  Mile 1-Mile 2 | 
@@ -642,6 +622,8 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 <br>
 <img src="https://cdn.discordapp.com/attachments/489227896909594628/516797301717598208/Current_State__Website.svg">
 </p>
+
+
 
 <br>
 <a href="#navigation">Back to Top</a>
