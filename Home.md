@@ -435,49 +435,148 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 <h2><a id="Schedule"><li></a>
 <b>Project Schedule</b></h2>
-<h3>Milestone 1:</h3>
+<details>
+    <summary>Milestone 1:</summary>
     <p>
       <ul>
-        <li>Documentation Artifacts</li>
+        <li>Wiki</li>
+           <ul>
+              <li>Marissa</li>
+           </ul>
         <li>Login/Register Functionality</li>
+           <ul>
+              <li>Austin</li>
+           </ul>
         <li>Fields for tables, task cards, projects, user profiles</li>
+           <ul>
+              <li>Kristen, Austin, Thien, Tyler, Marissa</li>
+           </ul>
         <li>Working Site</li>
+           <ul>
+              <li>Kristen, Austin, Thien, Tyler, Marissa</li>
+           </ul>
         <li>Functional Log In</li>
+           <ul>
+              <li>Austin</li>
+           </ul>
         <li>Project and Board Page</li>
+           <ul>
+              <li>Kristen, Thien</li>
+           </ul>
         <li>Web hosted through Netlify</li>
+           <ul>
+              <li>Tyler</li>
+           </ul>
+        <li>Database connection and design</li>
+           <ul>
+              <li>Tyler, Austin, Kristen, Marissa</li>
+           </ul>
+        <li>Scrumboard and Task Functionality</li>
+           <ul>
+              <li>Tyler, Thien, Marissa</li>
+           </ul>
+        <li>Project Board and Functionality</li>
+           <ul>
+              <li>Kristen, Thien</li>
+           </ul>
+        <li>React Framework</li>
+           <ul>
+              <li>Thien</li>
+           </ul>
       </ul>
     </p>
-<h3>Milestone 2:</h3><br>
+</details>
+<details>
+    <summary>Milestone 2:</summary>
 
    <p>
       <ul>
-        <li>Task Display Informtion</li>
+        <li>Task Display Information</li>
+           <ul>
+              <li>Tyler</li>
+           </ul>
         <li>Dashboard (To-do list, Notifications)</li>
+           <ul>
+              <li>Marissa, Austin</li>
+           </ul>
         <li>Track: points, number of tasks, project stats</li>
-        <li>User Profiles</li>        
+           <ul>
+              <li>Kristen, Tyler</li>
+           </ul>
+        <li>User Profiles</li>  
+           <ul>
+              <li>Austin, Thien</li>
+           </ul>      
         <li>Sort and Search data</li>
+           <ul>
+              <li>Tyler, Kristen, Thien</li>
+           </ul>
         <li>Board Themes(light, dark, rainbow)</li>
+           <ul>
+              <li>Thien, Marissa</li>
+           </ul>
         <li>Drag and Drop</li>
+           <ul>
+              <li>Thien</li>
+           </ul>
         <li>Multi-path updates</li>
+           <ul>
+              <li>Marissa, Austin, Thien, Tyler, Kristen</li>
+           </ul>
         <li>Logout Functionality</li>
-      </ul>
-    </p>
-<h3>Final Presentation:</h3><br>
-   <p>
-      <ul>
-        <li>Admin only/user privileges</li>
-        <li>Project overview page</li>
-        <li>Burndown Chart</li>
-        <li>Dashboard display upcoming meetings</li>
-        <li>Calendar functional</li>
-        <li>Flag Tasks for assistance</li>
-        <li>Message Board/DM</li>
-        <li>Export Data</li>
-        <li>Mobile Optimized</li>
+           <ul>
+              <li>Austin</li>
+           </ul>
       </ul>
    </p>
-</div>
+</details>
+<div>
+<details>
+    <summary>Final Presentation:</summary>
 
+   
+      <ul>
+        <li>Admin only/user privileges</li>
+           <ul>
+              <li>Austin, Tyler</li>
+           </ul>
+        <li>Project overview page</li>
+           <ul>
+              <li>Kristen</li>
+           </ul>
+        <li>Burndown Chart</li>
+           <ul>
+              <li>Tyler, Thien</li>
+           </ul>
+        <li>Dashboard display upcoming meetings</li>
+           <ul>
+              <li>Marissa, Thien</li>
+           </ul>
+        <li>Calendar functional</li>
+           <ul>
+              <li>Thien, Tyler, Austin</li>
+           </ul>
+        <li>Flag Tasks for assistance</li>
+           <ul>
+              <li>Tyler, Austin, Kristen</li>
+           </ul>
+        <li>Message Board/DM</li>
+           <ul>
+              <li>Kristen, Marissa</li>
+           </ul>
+        <li>Export Data</li>
+           <ul>
+              <li>Marissa, Tyler, Kristen</li>
+           </ul>
+        <li>Mobile Optimized</li>
+           <ul>
+              <li>Austin, Kristen, Marissa, Thien, Tyler</li>
+           </ul>
+      </ul>
+
+ </details>
+
+</div>
 <br>
 <a href="#navigation">Back to Top</a>
 
