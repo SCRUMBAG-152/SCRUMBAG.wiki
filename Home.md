@@ -530,9 +530,9 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
       </ul>
    </p>
 </details>
-<div>
-<details>
-    <summary>Final Presentation:</summary>
+
+<p>
+    Final Presentation:
 
    
       <ul>
@@ -574,9 +574,9 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
            </ul>
       </ul>
 
- </details>
 
-</div>
+
+</p>
 <br>
 <a href="#navigation">Back to Top</a>
 
