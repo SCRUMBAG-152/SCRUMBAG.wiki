@@ -439,11 +439,12 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
     <p>
       <ul>
         <li>Documentation Artifacts</li>
-        <li>Login/Register Collections</li>
+        <li>Login/Register Functionality</li>
         <li>Fields for tables, task cards, projects, user profiles</li>
         <li>Working Site</li>
         <li>Functional Log In</li>
         <li>Project and Board Page</li>
+        <li>Web hosted through Netlify</li>
       </ul>
     </p>
 <h3>Milestone 2:</h3><br>
@@ -456,8 +457,9 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
         <li>User Profiles</li>        
         <li>Sort and Search data</li>
         <li>Board Themes(light, dark, rainbow)</li>
-        <li>Web hosted through Netlify</li>
         <li>Drag and Drop</li>
+        <li>Multi-path updates</li>
+        <li>Logout Functionality</li>
       </ul>
     </p>
 <h3>Final Presentation:</h3><br>
