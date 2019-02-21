@@ -577,6 +577,31 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 
 </p>
+
+
+|  Week          |  Mile 1-Mile 2 | 
+| -------------- | --------------  | 
+| Feb 17	 | **Milestone 1**     | 
+| Feb 24	 | User Logout, Full Drag&Drop, Display Task Info, Testing |
+| Mar 3		 | Connect user (Company, Projects, Tasks), Testing |
+| Mar 10	 | User Profiles, Multipath Updates, Stat Tracking, Sort&Search, Testing |
+| Mar 17	 | Admin/User Roles, Multipath, Stats, Sort&Search, Testing |
+| Mar 24	 | User dashboard display, Calendar, Project Overview Page, Testing |
+| Mar 31	 | Burndown Chart, Export data, Calendar, Testing |
+
+<br>
+
+
+|  Week          |  Mile 2-Finish | 
+| -------------- | --------------  |
+| Apr 7		 | **Milestone 2**  |	
+| Apr 14	 | *Spring Break* Message Board, Flag tasks, Mobile, Testing |
+| Apr 21	 | Mobile Optimization, Testing |
+| Apr 28	 | **Presentations 4/30 & 5/2** |
+| May 5		 | **Presentations end** |
+
+
+
 <br>
 <a href="#navigation">Back to Top</a>
 
