@@ -497,32 +497,26 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
            </ul>
         <li>Dashboard (To-do list, Notifications)</li>
            <ul>
-              <li>Marissa, Austin</li>
+              <li>Thien, Tyler</li>
            </ul>
         <li>Track: points, number of tasks, project stats</li>
            <ul>
-              <li>Kristen, Tyler</li>
+              <li>Marissa</li>
            </ul>
         <li>User Profiles</li>  
            <ul>
-              <li>Austin, Thien</li>
+              <li>Austin, Tyler</li>
            </ul>      
         <li>Sort and Search data</li>
            <ul>
-              <li>Tyler, Kristen, Thien</li>
+              <li>Tyler, Kristen, Thien, Austin</li>
            </ul>
-        <li>Board Themes(light, dark, rainbow)</li>
-           <ul>
-              <li>Thien, Marissa</li>
-           </ul>
+        
         <li>Drag and Drop</li>
            <ul>
               <li>Thien</li>
            </ul>
-        <li>Multi-path updates</li>
-           <ul>
-              <li>Marissa, Austin, Thien, Tyler, Kristen</li>
-           </ul>
+        
         <li>Logout Functionality</li>
            <ul>
               <li>Austin</li>
@@ -541,17 +535,19 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 * Project overview page
     * Kristen
 * Burndown Chart
-    * Tyler, Thien
+    * Marissa
 * Dashboard display upcoming meetings
-    * Marissa, Thien
+    * Kristen, Thien
 * Calendar functional
-    * Thien, Tyler, Austin
+    * Kristen
 * Flag Tasks for assistance
     * Tyler, Austin, Kristen
 * Message Board/DM
     * Kristen, Marissa
 * Export Data
-    * Marissa, Tyler, Kristen
+    * Marissa
+*Board Themes (Colors)
+    *TBD
 * Mobile Optimized
     * Austin, Kristen, Marissa, Thien, Tyler
 </details>
@@ -564,8 +560,8 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 | Feb 17	 | **Milestone 1**     | 
 | Feb 24	 | User Logout, Full Drag&Drop, Display Task Info, Testing |
 | Mar 3		 | Connect user (Company, Projects, Tasks), Testing |
-| Mar 10	 | User Profiles, Multipath Updates, Stat Tracking, Sort&Search, Testing |
-| Mar 17	 | Admin/User Roles, Multipath, Stats, Sort&Search, Testing |
+| Mar 10	 | User Profiles, Stat Tracking, Sort&Search, Testing |
+| Mar 17	 | Stats, Sort&Search, Testing |
 | Mar 24	 | User dashboard display, Calendar, Project Overview Page, Testing |
 | Mar 31	 | Burndown Chart, Export data, Calendar, Testing |
 
@@ -576,7 +572,7 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 | -------------- | --------------  |
 | Apr 7		 | **Milestone 2**  |	
 | Apr 14	 | *Spring Break* Message Board, Flag tasks, Mobile, Testing |
-| Apr 21	 | Mobile Optimization, Testing |
+| Apr 21	 | Mobile Optimization, Testing, Admin/User Roles, Merge |
 | Apr 28	 | **Presentations 4/30 & 5/2** |
 | May 5		 | **Presentations end** |
 
