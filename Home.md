@@ -424,7 +424,13 @@ Scrum management has a flexible hierarchy that consists of Dreams, Novels, Epics
 
 <a id="New"><h2><b><li>SP19 New Features</li></h2></b></a>
 <div>
-
+*Drag and Drop columns
+*Drag and drop write to correct column
+*User Permissions
+*Analytics
+*Company specific information/projects/members
+*Calendar Writes to database and displays task due dates
+*Comments on the project
 <br>
 
 
